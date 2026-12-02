@@ -1,0 +1,8 @@
+{
+  "name": "Mujammil Weds Samira — Wedding Invitation",
+  "description": "Digital wedding invitation for Mujammil Weds Samira featuring all seven printed invitation cards, Rasm-e-Haldi, Nikah, and Walima event details, Google Maps directions, and guest blessings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
