@@ -101,7 +101,10 @@ export default function App() {
               <BismillahHeroSection />
             </motion.div>
 
-            {/* Card 3: Nikah Ceremony (PDF Card 6) */}
+            {/* Card 3: Scratch Card */}
+            <ScratchCardSection />
+
+            {/* Card 4: Nikah Ceremony (PDF Card 6) */}
             <PrintedPdfCard
               id="nikah-card"
               card={INVITATION_CARDS[5]}
@@ -109,9 +112,6 @@ export default function App() {
               onEnlarge={setLightboxIndex}
               eager
             />
-
-            {/* Card 4: Scratch Card */}
-            <ScratchCardSection />
 
             {/* Card 5: Nikah Countdown */}
             <CountdownCard
