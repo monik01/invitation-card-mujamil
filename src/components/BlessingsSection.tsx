@@ -229,7 +229,7 @@ export function BlessingsSection() {
           With best compliments from
           <br />
           <span className="font-semibold text-[#fbf3e2]">
-            ALL Mala &amp; Family in India &amp; UK
+            ALL Mala Family in India &amp; UK
           </span>
         </p>
 
